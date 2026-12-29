@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
-  <title>skrezaei — GitHub</title>
+  <title>Saeed Rezaei — Python, Data Automation and Mathematical Modeling</title>
   <defs>
     <radialGradient id="sky" cx="77%" cy="57%" r="61%">
       <stop stop-color="#713967"/><stop offset=".45" stop-color="#26224c"/><stop offset="1" stop-color="#0c1023"/>
@@ -93,9 +93,10 @@
     <path d="M199 360 Q529 427 842 392 T1260 305"/>
   </g>
   <g font-family="Consolas, 'Courier New', monospace" font-weight="bold">
-    <text x="78" y="106" font-size="23" letter-spacing="4" fill="#59ebdc">&gt; HELLO, WORLD</text>
-    <text x="70" y="214" font-size="104" letter-spacing="-5" fill="#fafaff">skrezaei<tspan fill="#59ebdc">_</tspan></text>
-    <text x="78" y="277" font-size="26" fill="#c1c6e5">Welcome to my GitHub.</text>
+    <text x="76" y="94" font-size="25" letter-spacing="3" fill="#59ebdc">&gt; @skrezaei</text>
+    <text x="70" y="187" font-size="80" letter-spacing="-4" fill="#fafaff">Saeed Rezaei<tspan fill="#59ebdc">_</tspan></text>
+    <text x="76" y="243" font-size="30" fill="#c1c6e5">Python · Data Automation</text>
+    <text x="76" y="284" font-size="30" fill="#c1c6e5">Mathematical Modeling</text>
   </g>
   </g>
 </svg>
