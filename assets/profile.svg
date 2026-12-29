@@ -1,102 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
-  <title>Saeed Rezaei — Python, Data Automation and Mathematical Modeling</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <title>Saeed Rezaei — Python, data automation and mathematical modeling</title>
   <defs>
-    <radialGradient id="sky" cx="77%" cy="57%" r="61%">
-      <stop stop-color="#713967"/><stop offset=".45" stop-color="#26224c"/><stop offset="1" stop-color="#0c1023"/>
-    </radialGradient>
-    <linearGradient id="sun" x2="0" y2="1">
-      <stop stop-color="#ffe59b"/><stop offset="1" stop-color="#ff558b"/>
-    </linearGradient>
-    <linearGradient id="waves">
-      <stop stop-color="#59ebdc"/><stop offset=".6" stop-color="#8683ff"/><stop offset="1" stop-color="#ff88cd"/>
-    </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="360" rx="24"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.2" fill="#95b6d6" opacity=".24"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-  <rect width="1200" height="360" fill="url(#sky)"/>
-  <g fill="#efeaff" opacity=".75">
-    <circle cx="520" cy="15" r="2"/>
-    <circle cx="657" cy="52" r="1"/>
-    <circle cx="794" cy="163" r="1"/>
-    <circle cx="931" cy="141" r="1"/>
-    <circle cx="1068" cy="193" r="2"/>
-    <circle cx="545" cy="112" r="1"/>
-    <circle cx="682" cy="105" r="1"/>
-    <circle cx="819" cy="172" r="1"/>
-    <circle cx="956" cy="106" r="2"/>
-    <circle cx="1093" cy="114" r="1"/>
-    <circle cx="570" cy="196" r="1"/>
-    <circle cx="707" cy="145" r="1"/>
-    <circle cx="844" cy="168" r="2"/>
-    <circle cx="981" cy="58" r="1"/>
-    <circle cx="1118" cy="22" r="1"/>
-    <circle cx="595" cy="60" r="1"/>
-    <circle cx="732" cy="172" r="2"/>
-    <circle cx="869" cy="151" r="1"/>
-    <circle cx="1006" cy="204" r="1"/>
-    <circle cx="1143" cy="124" r="1"/>
-    <circle cx="620" cy="118" r="2"/>
-    <circle cx="757" cy="186" r="1"/>
-    <circle cx="894" cy="121" r="1"/>
-    <circle cx="1031" cy="130" r="1"/>
-    <circle cx="1168" cy="213" r="2"/>
-    <circle cx="645" cy="163" r="1"/>
-    <circle cx="782" cy="187" r="1"/>
-    <circle cx="919" cy="78" r="1"/>
-    <circle cx="1056" cy="43" r="2"/>
-    <circle cx="533" cy="82" r="1"/>
-    <circle cx="670" cy="195" r="1"/>
-    <circle cx="807" cy="175" r="1"/>
-    <circle cx="944" cy="22" r="2"/>
-    <circle cx="1081" cy="150" r="1"/>
-    <circle cx="558" cy="145" r="1"/>
-    <circle cx="695" cy="214" r="1"/>
-    <circle cx="832" cy="150" r="2"/>
-    <circle cx="969" cy="160" r="1"/>
-    <circle cx="1106" cy="37" r="1"/>
-    <circle cx="583" cy="195" r="1"/>
-    <circle cx="720" cy="220" r="2"/>
-    <circle cx="857" cy="112" r="1"/>
-    <circle cx="994" cy="78" r="1"/>
-    <circle cx="1131" cy="118" r="1"/>
-    <circle cx="608" cy="25" r="2"/>
-    <circle cx="745" cy="213" r="1"/>
-    <circle cx="882" cy="61" r="1"/>
-    <circle cx="1019" cy="190" r="1"/>
-    <circle cx="1156" cy="186" r="2"/>
-    <circle cx="633" cy="49" r="1"/>
-    <circle cx="770" cy="193" r="1"/>
-    <circle cx="907" cy="204" r="1"/>
-    <path d="M720 60l3 11 11 3-11 3-3 11-3-11-11-3 11-3zM1092 101l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
-  </g>
-  <circle cx="927" cy="165" r="106" fill="url(#sun)"/>
-  <circle cx="927" cy="165" r="124" fill="none" stroke="#ffd7c4" opacity=".35"/>
-  <path fill="#12152f" d="M420 360Q665 70 842 239T1260 118V400H420Z"/>
-  <g stroke="url(#waves)" stroke-width="2" fill="none">
-    <path d="M420 360 Q665 70 842 239 T1260 118"/>
-    <path d="M407 360 Q657 91 842 248 T1260 129"/>
-    <path d="M394 360 Q649 112 842 257 T1260 140"/>
-    <path d="M381 360 Q641 133 842 266 T1260 151"/>
-    <path d="M368 360 Q633 154 842 275 T1260 162"/>
-    <path d="M355 360 Q625 175 842 284 T1260 173"/>
-    <path d="M342 360 Q617 196 842 293 T1260 184"/>
-    <path d="M329 360 Q609 217 842 302 T1260 195"/>
-    <path d="M316 360 Q601 238 842 311 T1260 206"/>
-    <path d="M303 360 Q593 259 842 320 T1260 217"/>
-    <path d="M290 360 Q585 280 842 329 T1260 228"/>
-    <path d="M277 360 Q577 301 842 338 T1260 239"/>
-    <path d="M264 360 Q569 322 842 347 T1260 250"/>
-    <path d="M251 360 Q561 343 842 356 T1260 261"/>
-    <path d="M238 360 Q553 364 842 365 T1260 272"/>
-    <path d="M225 360 Q545 385 842 374 T1260 283"/>
-    <path d="M212 360 Q537 406 842 383 T1260 294"/>
-    <path d="M199 360 Q529 427 842 392 T1260 305"/>
-  </g>
-  <g font-family="Consolas, 'Courier New', monospace" font-weight="bold">
-    <text x="76" y="94" font-size="25" letter-spacing="3" fill="#59ebdc">&gt; @skrezaei</text>
-    <text x="70" y="187" font-size="80" letter-spacing="-4" fill="#fafaff">Saeed Rezaei<tspan fill="#59ebdc">_</tspan></text>
-    <text x="76" y="243" font-size="30" fill="#c1c6e5">Python · Data Automation</text>
-    <text x="76" y="284" font-size="30" fill="#c1c6e5">Mathematical Modeling</text>
-  </g>
+    <rect width="1200" height="320" fill="#091727"/>
+    <rect x="608" width="592" height="320" fill="url(#grid)"/>
+    <g transform="translate(960 160) rotate(-14)" stroke-width="2.2" fill="none">
+    <path transform="scale(0.130)" stroke="hsl(168,80%,68%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.178)" stroke="hsl(170,80%,66.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.226)" stroke="hsl(172,80%,65.2%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.274)" stroke="hsl(174,80%,63.8%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.322)" stroke="hsl(176,80%,62.4%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.370)" stroke="hsl(178,80%,61%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.418)" stroke="hsl(180,80%,59.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.466)" stroke="hsl(182,80%,58.2%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.514)" stroke="hsl(184,80%,56.8%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.562)" stroke="hsl(186,80%,55.4%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.610)" stroke="hsl(188,80%,54%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.658)" stroke="hsl(190,80%,52.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.706)" stroke="hsl(192,80%,51.2%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.754)" stroke="hsl(194,80%,49.8%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.802)" stroke="hsl(196,80%,48.400000000000006%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.850)" stroke="hsl(198,80%,47%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.898)" stroke="hsl(200,80%,45.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.946)" stroke="hsl(202,80%,44.2%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(0.994)" stroke="hsl(204,80%,42.8%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.042)" stroke="hsl(206,80%,41.400000000000006%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.090)" stroke="hsl(208,80%,40%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.138)" stroke="hsl(210,80%,38.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.186)" stroke="hsl(212,80%,37.2%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.234)" stroke="hsl(214,80%,35.800000000000004%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.282)" stroke="hsl(216,80%,34.400000000000006%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.330)" stroke="hsl(218,80%,33%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    <path transform="scale(1.378)" stroke="hsl(220,80%,31.6%)" d="M-218 0 C-215-98-90-72-35-135 S90-204 123-125 S246-82 223 8 S96 65 62 132 S-112 181-135 108 S-221 80-218 0Z"/>
+    </g>
+    <path d="M960 0V320M656 160H1200" stroke="#cdf8ff" opacity=".35" stroke-dasharray="4 6"/>
+    <circle cx="960" cy="160" r="7" fill="#80ffe0"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path stroke="#67efcf" stroke-width="4" d="M72 76H114"/>
+      <text x="132" y="84" font-size="23" font-weight="bold" letter-spacing="4" fill="#67efcf">SKREZAEI</text>
+      <text x="66" y="182" font-size="86" font-weight="bold" letter-spacing="-4" fill="#f4f9ff">Saeed Rezaei</text>
+      <text x="72" y="247" font-size="28" fill="#c3d6e8">Python · Data Automation · Mathematical Modeling</text>
+    </g>
   </g>
 </svg>
